@@ -209,14 +209,7 @@ if getgenv then
     getgenv().PK_KEY = USER_KEY
 end
 
-local USER_KEY = promptForKey()
-if USER_KEY == "" then
-    failAndKick("No key entered")
-    return
-end
-if getgenv then
-    getgenv().PK_KEY = USER_KEY
-end
+
 
 local function failAndKick(reason)
     local msg = "PK Loader Error: " .. tostring(reason or "Verification failed")
