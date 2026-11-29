@@ -3,7 +3,7 @@ local HttpService = game:GetService("HttpService")
 local RbxAnalyticsService = game:GetService("RbxAnalyticsService")
 
 local LocalPlayer = Players.LocalPlayer
-local API_URL = "http://localhost:3000"
+local API_URL = "https://inputs-recommends-pond-yamaha.trycloudflare.com"
 local USER_KEY = (getgenv and getgenv().PK_KEY) or ""
 
 local function failAndKick(reason)
@@ -86,3 +86,4 @@ if not fn then
 end
 
 fn()
+
